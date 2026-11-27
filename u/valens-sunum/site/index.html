@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="tr">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'none'; frame-src 'none'; worker-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'"><meta name="robots" content="noindex, nofollow"><script>(function(){
+if(self.origin!=="null"){var p=location.pathname.split("/");var s=p.pop()||"index.html";location.replace(p.slice(0,-1).join("/")+"/?s="+encodeURIComponent(s)+location.hash);return}
+var d={};try{d=JSON.parse(window.name||"{}")}catch(e){d={}}if(typeof d!=="object"||!d)d={};
+function y(){try{window.name=JSON.stringify(d)}catch(e){}}
+var depo={getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?String(d[k]):null},setItem:function(k,v){d[k]=String(v);y()},
+removeItem:function(k){delete d[k];y()},clear:function(){d={};y()},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}};
+try{Object.defineProperty(window,"localStorage",{value:depo,configurable:false});Object.defineProperty(window,"sessionStorage",{value:depo,configurable:false})}catch(e){}
+})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Valens Pera · Dijital büyüme önerisi</title>
+<style>
+:root{--g:#14181f;--k:#f7f1ea;--a:#c07a4f;--a2:#e2a77c;--s:#7a7f87;--y:#1d2026}
+*{box-sizing:border-box}html,body{height:100%;margin:0}body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--g);color:var(--y);overflow:hidden}
+.deste{height:100%;display:flex;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.slayt{flex:0 0 100%;height:100%;overflow-y:auto;padding:clamp(22px,5vw,64px);padding-bottom:110px;display:flex;flex-direction:column;justify-content:center}
+.ic{max-width:1040px;width:100%;margin:0 auto}
+.koyu{background:radial-gradient(900px 500px at 85% 10%,#3a2a2a,transparent),var(--g);color:#f3eee8}.acik{background:var(--k)}
+h1{font:500 clamp(34px,6vw,68px)/1.05 "Iowan Old Style",Palatino,Georgia,serif;margin:0 0 18px;letter-spacing:-.01em}
+h2{font:500 clamp(26px,4.2vw,44px)/1.1 "Iowan Old Style",Palatino,Georgia,serif;margin:0 0 18px}
+.etiket{font:700 12px system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--a);margin-bottom:12px}
+.iz{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.kart{background:#fff;border-radius:20px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.06)}.koyu .kart{background:rgba(255,255,255,.06);box-shadow:none;border:1px solid rgba(255,255,255,.1)}
+.buyuk{font:500 44px/1 "Iowan Old Style",Georgia,serif;color:var(--a)}.koyu .buyuk{color:var(--a2)}
+.kucuk{font-size:13px;color:var(--s)}.koyu .kucuk{color:#b7aea4}
+.olcer{height:10px;border-radius:99px;background:#eadfd2;overflow:hidden;margin-top:8px}.olcer i{display:block;height:100%;background:var(--a)}
+.urun{display:flex;flex-direction:column;gap:8px;text-decoration:none;color:inherit;border-radius:20px;padding:20px;background:linear-gradient(150deg,#2a3550,#14181f);color:#fff;min-height:170px}
+.urun b{font-size:18px}.urun span{opacity:.8;font-size:14px}.urun em{margin-top:auto;font-style:normal;font-weight:700;color:var(--a2)}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden}th,td{padding:12px 14px;border-bottom:1px solid #eee4d8;text-align:left}th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--s)}
+.tablo{overflow-x:auto;border-radius:18px}
+.kontrol{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:14px;padding:14px calc(14px + env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(10,12,16,.75));z-index:5}
+.kontrol button{width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:var(--g);font-size:22px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.kontrol button:disabled{opacity:.35}
+.noktalar{display:flex;gap:7px}.noktalar i{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.45);transition:.2s}.noktalar i.a{width:24px;background:#fff}
+.adim{display:flex;gap:14px;align-items:flex-start;margin:12px 0}.adim b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--a);color:#fff;display:grid;place-items:center}
+</style>
+</head>
+<body>
+<div class="deste" id="deste" data-testid="deste">
+  <section class="slayt koyu"><div class="ic">
+    <div class="etiket">AI Dijital Ajans · Müşteri sunumu</div>
+    <h1>Valens Pera için<br>doğrudan rezervasyon büyümesi</h1>
+    <p style="max-width:620px;font-size:18px;opacity:.88">Kurgusal örnek işletme üzerinde hazırlanmış ön inceleme, çalışan prototipler ve uygulama planı. Kaydırarak veya oklarla ilerleyin.</p>
+    <p class="kucuk">Tüm ölçümler ve rakamlar örnektir; gerçek işletme verisi içermez.</p>
+  </div></section>
+
+  <section class="slayt acik"><div class="ic">
+    <div class="etiket">01 · Mevcut durum</div><h2>Misafir siteye geliyor, rezervasyona ulaşmıyor</h2>
+    <div class="iz">
+      <div class="kart"><div class="buyuk">12,3 sn</div><b>Mobil açılış</b><div class="kucuk">Ana içeriğin görünme süresi (örnek ölçüm)</div><div class="olcer"><i style="width:18%"></i></div></div>
+      <div class="kart"><div class="buyuk">15/100</div><b>Dönüşüm puanı</b><div class="kucuk">Tıklanabilir telefon, form ve ölçüm eksik</div><div class="olcer"><i style="width:15%"></i></div></div>
+      <div class="kart"><div class="buyuk">0</div><b>Online talep kanalı</b><div class="kucuk">Sohbet, WhatsApp veya hızlı rezervasyon yok</div><div class="olcer"><i style="width:3%"></i></div></div>
+    </div>
+  </div></section>
+
+  <section class="slayt acik"><div class="ic">
+    <div class="etiket">02 · Rakip karşılaştırması</div><h2>Bölgedeki rakipler bir adım önde</h2>
+    <div class="tablo"><table><thead><tr><th>İşletme</th><th>Mobil hız</th><th>Online rezervasyon</th><th>Sohbet/WhatsApp</th></tr></thead><tbody>
+      <tr><td><b>Valens Pera</b></td><td>Yavaş</td><td>Harici motor, akış kopuk</td><td>Yok</td></tr>
+      <tr><td>Rakip A (örnek)</td><td>Hızlı</td><td>Var</td><td>WhatsApp</td></tr>
+      <tr><td>Rakip B (örnek)</td><td>Orta</td><td>Var</td><td>Yok</td></tr>
+      <tr><td>Rakip C (örnek)</td><td>Hızlı</td><td>Var</td><td>Sohbet botu</td></tr></tbody></table></div>
+  </div></section>
+
+  <section class="slayt koyu"><div class="ic">
+    <div class="etiket">03 · Çalışan prototipler</div><h2>Şimdi telefonunuzda deneyin</h2>
+    <div class="iz" data-testid="urun-baglantilari">
+      <a class="urun" href="../../valens-otel/" target="_blank" data-testid="baglanti-otel"><b>Yeni web sitesi</b><span>5 sayfa · 3 adımlı rezervasyon</span><em>Aç →</em></a>
+      <a class="urun" href="../../valens-panel/" target="_blank"><b>Operasyon paneli</b><span>Takvim, housekeeping, stok, rapor</span><em>Aç →</em></a>
+      <a class="urun" href="../../valens-asistan/" target="_blank"><b>Misafir asistanı</b><span>Sohbetle rezervasyon (simülasyon)</span><em>Aç →</em></a>
+      <a class="urun" href="../../valens-otomasyon/" target="_blank"><b>Misafir yolculuğu</b><span>İzne dayalı otomasyon</span><em>Aç →</em></a>
+      <a class="urun" href="../../valens-reklam/" target="_blank"><b>Kampanya stüdyosu</b><span>Google + Instagram taslakları</span><em>Aç →</em></a>
+    </div>
+    <p class="kucuk" style="margin-top:14px">Prototipler statiktir: sunucu, ödeme ve gerçek mesaj gönderimi yoktur.</p>
+  </div></section>
+
+  <section class="slayt acik"><div class="ic">
+    <div class="etiket">04 · Yatırım (tahmini)</div><h2>Aşamalı ve ölçülebilir başlangıç</h2>
+    <div class="iz">
+      <div class="kart"><b>1. Aşama · Web sitesi + rezervasyon akışı</b><div class="buyuk" style="font-size:32px;margin:10px 0">~85.000 TL</div><div class="kucuk">Kurulum · 3–4 hafta · aylık bakım ~4.000 TL</div></div>
+      <div class="kart"><b>2. Aşama · Asistan + otomasyon</b><div class="buyuk" style="font-size:32px;margin:10px 0">~70.000 TL</div><div class="kucuk">Kurulum · aylık ~6.500 TL (API ve mesaj ücretleri dahil tahmin)</div></div>
+      <div class="kart"><b>3. Aşama · Operasyon paneli</b><div class="buyuk" style="font-size:32px;margin:10px 0">~120.000 TL</div><div class="kucuk">PMS entegrasyonu kapsamına göre değişir</div></div>
+    </div>
+    <p class="kucuk" style="margin-top:12px">Tutarlar KDV hariç tahmindir; gereksinimler netleşince teklif güncellenir. Gelir veya tasarruf garantisi verilmez.</p>
+  </div></section>
+
+  <section class="slayt koyu"><div class="ic">
+    <div class="etiket">05 · Sonraki adımlar</div><h2>İki hafta içinde ilk sonuç</h2>
+    <div class="adim"><b>1</b><div><b>Keşif görüşmesi</b><br><span class="kucuk">Rezervasyon hacmi, mevcut sistemler ve hedefler</span></div></div>
+    <div class="adim"><b>2</b><div><b>Pilot kapsam</b><br><span class="kucuk">Web sitesi + rezervasyon akışı, ölçüm kurulumu</span></div></div>
+    <div class="adim"><b>3</b><div><b>Ölç ve büyüt</b><br><span class="kucuk">İlk 30 günün verisine göre asistan ve otomasyon</span></div></div>
+    <p style="margin-top:22px"><button class="dugme-iletisim" id="ilgi" data-testid="ilgi" style="min-height:50px;padding:0 22px;border-radius:999px;border:0;background:var(--a);color:#fff;font-weight:700;cursor:pointer">Görüşme planla</button></p>
+    <p class="kucuk" id="ilgiNot" data-testid="ilgi-not"></p>
+  </div></section>
+</div>
+<div class="kontrol"><button id="geri" aria-label="Önceki" data-testid="geri">‹</button><div class="noktalar" id="noktalar"></div><button id="ileri" aria-label="Sonraki" data-testid="ileri">›</button></div>
+<script>
+(function () {
+  const d = document.getElementById("deste"), n = d.children.length, nok = document.getElementById("noktalar"); let i = 0, bx = null;
+  for (let k = 0; k < n; k++) nok.appendChild(document.createElement("i"));
+  function git(k) { i = Math.max(0, Math.min(n - 1, k)); d.style.transform = `translateX(${-i * 100}%)`; [...nok.children].forEach((e, j) => e.classList.toggle("a", j === i));
+    document.getElementById("geri").disabled = i === 0; document.getElementById("ileri").disabled = i === n - 1; d.dataset.slayt = String(i); }
+  document.getElementById("geri").addEventListener("click", () => git(i - 1));
+  document.getElementById("ileri").addEventListener("click", () => git(i + 1));
+  document.addEventListener("keydown", e => { if (e.key === "ArrowRight") git(i + 1); if (e.key === "ArrowLeft") git(i - 1); });
+  d.addEventListener("touchstart", e => { bx = e.touches[0].clientX; }, { passive: true });
+  d.addEventListener("touchend", e => { if (bx === null) return; const fark = e.changedTouches[0].clientX - bx; if (Math.abs(fark) > 50) git(i + (fark < 0 ? 1 : -1)); bx = null; });
+  document.getElementById("ilgi").addEventListener("click", () => { document.getElementById("ilgiNot").textContent = "Talebiniz not edildi (prototip). Canlı sürümde takvim bağlantısı açılır."; });
+  git(0);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+{
+ "guncelleme": "2026-11-27T23:07:57+03:00",
+ "not": "Tüm ürünler statik etkileşimli prototiptir; kurgusal örnek işletmeler kullanılır. Sunucu/API gerektiren canlı özellikler her üründe ayrıca listelenmiştir.",
+ "urunler": [
+  {
+   "slug": "valens-asistan",
+   "ad": "Valens Concierge · Yapay zekâ misafir asistanı",
+   "tur": "ai_asistan",
+   "aciklama": "Sohbetle rezervasyon talebi, oda bilgisi, transfer ve resepsiyona devir (açıkça etiketli simülasyon).",
+   "statik": true,
+   "canli_icin": [
+    "Yapay zekâ model API'si (kullanım başına ücretli olabilir)",
+    "Otelin onayladığı bilgi tabanı",
+    "WhatsApp Business Platform veya site sohbet entegrasyonu",
+    "Canlı devir için resepsiyon paneli"
+   ],
+   "sayfa": 1,
+   "url": "https://emre5528.github.io/ajans-urunler/u/valens-asistan/",
+   "renk": "#2a3550",
+   "simge": "✦"
+  },
+  {
+   "slug": "valens-otel",
+   "ad": "Valens Pera · Otel web sitesi",
+   "tur": "web_sitesi",
+   "aciklama": "5 sayfalık butik otel sitesi: odalar ve filtre, 3 adımlı rezervasyon, deneyimler, iletişim.",
+   "statik": true,
+   "canli_icin": [
+    "Otelin rezervasyon motoru / kanal yöneticisi bağlantısı (müsaitlik ve fiyat)",
+    "Ödeme altyapısı (3D Secure)",
+    "E-posta onay servisi",
+    "Alan adı ve barındırma"
+   ],
+   "sayfa": 5,
+   "url": "https://emre5528.github.io/ajans-urunler/u/valens-otel/",
+   "renk": "#c07a4f",
+   "simge": "V"
+  },
+  {
+   "slug": "valens-otomasyon",
+   "ad": "Misafir yolculuğu otomasyonu",
+   "tur": "otomasyon",
+   "aciklama": "Rezervasyon onayından yorum isteğine 5 adımlı, izne dayalı e-posta/WhatsApp akışı; izin yoksa pazarlama adımı atlanır.",
+   "statik": true,
+   "canli_icin": [
+    "E-posta gönderim servisi (SMTP, SPF/DKIM)",
+    "WhatsApp Business Platform (mesaj başı ücretli)",
+    "PMS'ten rezervasyon olayları (webhook)",
+    "İzin/ret kayıt sistemi (KVKK, İYS)",
+    "Zamanlanmış iş çalıştırıcı (sunucu)"
+   ],
+   "sayfa": 1,
+   "url": "https://emre5528.github.io/ajans-urunler/u/valens-otomasyon/",
+   "renk": "#22305a",
+   "simge": "⟳"
+  },
+  {
+   "slug": "valens-panel",
+   "ad": "Valens Operasyon · Otel yönetim paneli",
+   "tur": "yonetim_paneli",
+   "aciklama": "Doluluk, oda takvimi, çift rezervasyon engelli kayıt, housekeeping, görev panosu, stok ve raporlar.",
+   "statik": true,
+   "canli_icin": [
+    "PMS / kanal yöneticisi entegrasyonu",
+    "Kullanıcı girişi ve rol yetkileri",
+    "Sunucu veritabanı ve yedekleme",
+    "Mobil bildirimler"
+   ],
+   "sayfa": 1,
+   "url": "https://emre5528.github.io/ajans-urunler/u/valens-panel/",
+   "renk": "#1d2633",
+   "simge": "▦"
+  },
+  {
+   "slug": "valens-reklam",
+   "ad": "Kampanya Stüdyosu · reklam çalışması",
+   "tur": "reklam",
+   "aciklama": "Google arama ve Instagram reklam önizlemeleri, karakter sınırı denetimi, A/B varyantı, tahmini medya planı.",
+   "statik": true,
+   "canli_icin": [
+    "Yetkili Google Ads ve Meta reklam hesabı",
+    "Reklam bütçesi (müşteriye ait)",
+    "Dönüşüm ölçümü (Analytics/Pixel)",
+    "Yayın için müşteri onayı"
+   ],
+   "sayfa": 1,
+   "url": "https://emre5528.github.io/ajans-urunler/u/valens-reklam/",
+   "renk": "#14181f",
+   "simge": "◎"
+  },
+  {
+   "slug": "valens-sunum",
+   "ad": "Müşteri sunumu · dijital büyüme önerisi",
+   "tur": "sunum",
+   "aciklama": "6 slaytlık mobil sunum: mevcut durum, rakipler, çalışan prototip bağlantıları, tahmini yatırım ve sonraki adımlar.",
+   "statik": true,
+   "canli_icin": [
+    "Gerçek işletme için: müşteriye özel ölçümler ve onaylı rakip verisi",
+    "Takvim/CRM bağlantısı (görüşme planlama)"
+   ],
+   "sayfa": 1,
+   "url": "https://emre5528.github.io/ajans-urunler/u/valens-sunum/",
+   "renk": "#3a2a2a",
+   "simge": "▶"
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="tr">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'none'; frame-src 'none'; worker-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'"><meta name="robots" content="noindex, nofollow"><script>(function(){
+if(self.origin!=="null"){var p=location.pathname.split("/");var s=p.pop()||"index.html";location.replace(p.slice(0,-1).join("/")+"/?s="+encodeURIComponent(s)+location.hash);return}
+var d={};try{d=JSON.parse(window.name||"{}")}catch(e){d={}}if(typeof d!=="object"||!d)d={};
+function y(){try{window.name=JSON.stringify(d)}catch(e){}}
+var depo={getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?String(d[k]):null},setItem:function(k,v){d[k]=String(v);y()},
+removeItem:function(k){delete d[k];y()},clear:function(){d={};y()},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}};
+try{Object.defineProperty(window,"localStorage",{value:depo,configurable:false});Object.defineProperty(window,"sessionStorage",{value:depo,configurable:false})}catch(e){}
+})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rezervasyon · Valens Pera</title>
+<link rel="stylesheet" href="assets/stil.css">
+</head>
+<body>
+<header class="site-ust"><div class="kap">
+  <a class="marka" href="index.html"><span data-gorsel="logo"></span><span><b>VALENS</b><small>PERA · İSTANBUL</small></span></a>
+  <button class="menu-dugme" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+  <nav class="menu"><a href="index.html">Ana sayfa</a><a href="odalar.html">Odalar</a><a href="deneyimler.html">Deneyimler</a><a href="iletisim.html">İletişim</a><a class="dugme" href="rezervasyon.html" aria-current="page">Rezervasyon</a></nav>
+</div></header>
+
+<main class="bolum kum" style="padding-top:44px"><div class="kap">
+  <span class="ust-not">Güvenli rezervasyon · prototip</span><h1 style="font-size:clamp(30px,4.6vw,46px)">Konaklamanızı planlayın</h1>
+  <ol class="adimlar" id="adimlar" aria-label="Rezervasyon adımları">
+    <li class="aktif"><span>Tarih ve misafir</span></li><li><span>Oda ve ekstralar</span></li><li><span>Misafir bilgileri</span></li>
+  </ol>
+  <div class="rez-duzen">
+    <div>
+      <section id="a1" data-testid="adim-1">
+        <div class="form-izgara">
+          <div class="alan"><label for="giris">Giriş tarihi</label><input type="date" id="giris" data-testid="giris" required></div>
+          <div class="alan"><label for="cikis">Çıkış tarihi</label><input type="date" id="cikis" data-testid="cikis" required></div>
+          <div class="alan"><label for="yetiskin">Yetişkin</label><select id="yetiskin" data-testid="yetiskin"><option>1</option><option selected>2</option><option>3</option></select></div>
+          <div class="alan"><label for="cocuk">Çocuk (0–11)</label><select id="cocuk" data-testid="cocuk"><option selected>0</option><option>1</option><option>2</option></select></div>
+        </div>
+        <div class="hata" id="h1"></div>
+        <button class="dugme" data-testid="ileri-1" id="ileri1">Odaları göster</button>
+      </section>
+      <section id="a2" class="gizli" data-testid="adim-2">
+        <div class="oda-sec" id="odaSec"></div>
+        <h3 style="margin-top:26px">Ekstralar</h3><div id="ekstralar"></div>
+        <div class="hata" id="h2"></div>
+        <p style="display:flex;gap:10px;flex-wrap:wrap"><button class="dugme hayalet" id="geri2">Geri</button><button class="dugme" id="ileri2" data-testid="ileri-2">Devam et</button></p>
+      </section>
+      <section id="a3" class="gizli" data-testid="adim-3">
+        <form id="misafir" class="form-izgara" novalidate>
+          <div class="alan"><label for="ad">Ad soyad</label><input id="ad" data-testid="ad" autocomplete="off" required></div>
+          <div class="alan"><label for="eposta">E-posta</label><input id="eposta" type="email" data-testid="eposta" autocomplete="off" required></div>
+          <div class="alan"><label for="tel">Telefon</label><input id="tel" inputmode="tel" data-testid="tel" autocomplete="off"></div>
+          <div class="alan"><label for="varis">Tahmini varış</label><select id="varis"><option>14:00–16:00</option><option>16:00–20:00</option><option>20:00 sonrası</option></select></div>
+          <div class="alan tam"><label for="not">Özel istek</label><textarea id="not" placeholder="Örn. yüksek kat, erken giriş"></textarea></div>
+          <label class="tam" style="display:flex;gap:10px;align-items:flex-start;font-size:14px"><input type="checkbox" id="kvkk" data-testid="kvkk" style="width:22px;height:22px;accent-color:var(--bakir)"> Kişisel verilerin rezervasyon amacıyla işlenmesine ilişkin aydınlatma metnini okudum (örnek metin).</label>
+          <div class="hata tam" id="h3"></div>
+          <p class="tam" style="display:flex;gap:10px;flex-wrap:wrap"><button type="button" class="dugme hayalet" id="geri3">Geri</button><button class="dugme" data-testid="onayla">Rezervasyonu tamamla</button></p>
+          <p class="tam not-ornek">Prototip: bilgileriniz hiçbir sunucuya gönderilmez, yalnızca bu sekmede tutulur. Canlı sistemde ödeme ve müsaitlik otelin rezervasyon motoruyla doğrulanır.</p>
+        </form>
+      </section>
+      <section id="a4" class="gizli" data-testid="onay-ekrani">
+        <div class="onay"><div class="ust-not">Talebiniz alındı</div><div class="kod" id="kod" data-testid="rez-kod"></div>
+          <p id="onayMetin"></p><p class="not-ornek">Simülasyon: e-posta gönderilmedi, ödeme alınmadı.</p>
+          <p style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap"><a class="dugme" href="deneyimler.html">Konaklamanızı zenginleştirin</a><button class="dugme hayalet" id="yeni">Yeni rezervasyon</button></p></div>
+      </section>
+    </div>
+    <aside class="ozet" aria-live="polite" data-testid="ozet">
+      <span class="ust-not" style="color:var(--bakir-2)">Özet</span>
+      <dl id="ozetListe"></dl>
+      <div class="toplam"><span>Toplam</span><span id="toplam" data-testid="toplam">—</span></div>
+      <p style="font-size:12.5px;opacity:.7;margin-bottom:0">Örnek fiyatlar, KDV dahil gösterim amaçlıdır.</p>
+    </aside>
+  </div>
+</div></main>
+
+<script src="assets/gorseller.js"></script>
+<script src="assets/uygulama.js"></script>
+<script>
+(function () {
+  const V = window.VALENS, G = window.VALENS_GORSEL, $ = id => document.getElementById(id);
+  const t = Object.assign({ giris: V.gun(7), cikis: V.gun(9), kisi: 2, oda: null, ekstra: [] }, V.depo.al("taslak", {}));
+  const durum = { giris: t.giris, cikis: t.cikis, yetiskin: Math.min(3, t.kisi || 2), cocuk: 0, oda: t.oda, ekstra: new Set(t.ekstra || []) };
+  $("giris").min = V.gun(0); $("cikis").min = V.gun(1); $("giris").value = durum.giris; $("cikis").value = durum.cikis; $("yetiskin").value = String(durum.yetiskin);
+  function adim(n) {
+    ["a1", "a2", "a3", "a4"].forEach((id, i) => $(id).classList.toggle("gizli", i !== n - 1));
+    [...$("adimlar").children].forEach((li, i) => { li.classList.toggle("aktif", i === n - 1); li.classList.toggle("bitti", i < n - 1); });
+    $("adimlar").classList.toggle("gizli", n === 4); window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  function toplam() {
+    const n = V.gece(durum.giris, durum.cikis), o = V.ODALAR.find(x => x.id === durum.oda), kisi = durum.yetiskin + durum.cocuk;
+    const satir = [["Tarih", `${durum.giris.split("-").reverse().join(".")} → ${durum.cikis.split("-").reverse().join(".")}`], ["Gece", n > 0 ? n : "—"], ["Misafir", `${durum.yetiskin} yetişkin${durum.cocuk ? ", " + durum.cocuk + " çocuk" : ""}`]];
+    let t = 0;
+    if (o && n > 0) { satir.push([o.ad, V.tl(o.fiyat * n)]); t += o.fiyat * n; }
+    V.EKSTRALAR.filter(e => durum.ekstra.has(e.id)).forEach(e => { const f = e.kisiBasi ? e.fiyat * kisi * Math.max(n, 0) : e.fiyat; satir.push([e.ad, V.tl(f)]); t += f; });
+    $("ozetListe").innerHTML = satir.map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join("");
+    $("toplam").textContent = t ? V.tl(t) : "—"; return t;
+  }
+  function kaydet() { V.depo.yaz("taslak", { giris: durum.giris, cikis: durum.cikis, kisi: durum.yetiskin, oda: durum.oda, ekstra: [...durum.ekstra] }); }
+  ["giris", "cikis", "yetiskin", "cocuk"].forEach(id => $(id).addEventListener("change", () => {
+    durum.giris = $("giris").value; durum.cikis = $("cikis").value; durum.yetiskin = +$("yetiskin").value; durum.cocuk = +$("cocuk").value; toplam(); kaydet();
+  }));
+  $("ileri1").addEventListener("click", () => {
+    if (!durum.giris || !durum.cikis || V.gece(durum.giris, durum.cikis) < 1) { $("h1").textContent = "Çıkış tarihi girişten en az bir gün sonra olmalı."; return; }
+    if (durum.giris < V.gun(0)) { $("h1").textContent = "Geçmiş bir tarih seçilemez."; return; }
+    $("h1").textContent = ""; odalar(); adim(2);
+  });
+  function odalar() {
+    const kisi = durum.yetiskin + durum.cocuk, kutu = $("odaSec"); kutu.replaceChildren();
+    V.ODALAR.forEach(o => {
+      const uygun = o.kisi >= kisi, b = document.createElement("button");
+      b.type = "button"; b.className = "oda-satir"; b.dataset.testid = "oda-" + o.id; b.disabled = !uygun; b.setAttribute("aria-pressed", String(durum.oda === o.id));
+      b.innerHTML = `<span class="m">${G[o.gorsel]}</span><span><b style="font-family:var(--serif);font-size:19px;font-weight:500">${o.ad}</b><br><small style="color:var(--soluk)">${o.m2} m² · ${o.kisi} kişi · ${o.ozellik[1]}</small>${uygun ? "" : '<br><small style="color:#a13a2a">Bu misafir sayısı için uygun değil</small>'}</span><span class="fiyat">${V.tl(o.fiyat)}<br><small>/ gece</small></span>`;
+      if (!uygun) b.style.opacity = ".5";
+      b.addEventListener("click", () => { durum.oda = o.id; kutu.querySelectorAll(".oda-satir").forEach(x => x.setAttribute("aria-pressed", String(x === b))); toplam(); kaydet(); });
+      kutu.appendChild(b);
+    });
+    if (durum.oda && !V.ODALAR.find(o => o.id === durum.oda && o.kisi >= kisi)) durum.oda = null;
+    const e = $("ekstralar"); e.replaceChildren();
+    V.EKSTRALAR.forEach(x => {
+      const l = document.createElement("label"); l.className = "ekstra";
+      l.innerHTML = `<input type="checkbox" data-testid="ekstra-${x.id}" ${durum.ekstra.has(x.id) ? "checked" : ""}><span style="flex:1">${x.ad}</span><span class="fiyat">+${V.tl(x.fiyat)}</span>`;
+      l.querySelector("input").addEventListener("change", ev => { ev.target.checked ? durum.ekstra.add(x.id) : durum.ekstra.delete(x.id); toplam(); kaydet(); });
+      e.appendChild(l);
+    });
+    toplam();
+  }
+  $("geri2").addEventListener("click", () => adim(1));
+  $("ileri2").addEventListener("click", () => { if (!durum.oda) { $("h2").textContent = "Lütfen bir oda seçin."; return; } $("h2").textContent = ""; adim(3); });
+  $("geri3").addEventListener("click", () => adim(2));
+  $("misafir").addEventListener("submit", e => {
+    e.preventDefault();
+    const ad = $("ad").value.trim(), ep = $("eposta").value.trim();
+    if (ad.length < 3) { $("h3").textContent = "Ad soyad girin."; $("ad").focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(ep)) { $("h3").textContent = "Geçerli bir e-posta adresi girin."; $("eposta").focus(); return; }
+    if (!$("kvkk").checked) { $("h3").textContent = "Devam etmek için aydınlatma metnini onaylayın."; return; }
+    $("h3").textContent = "";
+    const kod = "VP-" + Math.random().toString(36).slice(2, 7).toUpperCase(), tut = toplam(), o = V.ODALAR.find(x => x.id === durum.oda);
+    const gecmis = V.depo.al("rezervasyonlar", []); gecmis.push({ kod, oda: o.ad, giris: durum.giris, cikis: durum.cikis, toplam: tut }); V.depo.yaz("rezervasyonlar", gecmis);
+    $("kod").textContent = kod;
+    $("onayMetin").textContent = `${ad.split(" ")[0]}, ${o.ad} için ${V.gece(durum.giris, durum.cikis)} gecelik talebiniz oluşturuldu. Toplam ${V.tl(tut)}.`;
+    adim(4); V.toast("Rezervasyon talebi " + kod + " oluşturuldu (prototip)");
+  });
+  $("yeni").addEventListener("click", () => { durum.oda = null; durum.ekstra.clear(); kaydet(); $("misafir").reset(); adim(1); toplam(); });
+  toplam();
+  if (durum.oda && V.gece(durum.giris, durum.cikis) > 0) { odalar(); adim(2); }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'none'; frame-src 'none'; worker-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'"><meta name="robots" content="noindex, nofollow"><script>(function(){
+if(self.origin!=="null"){var p=location.pathname.split("/");var s=p.pop()||"index.html";location.replace(p.slice(0,-1).join("/")+"/?s="+encodeURIComponent(s)+location.hash);return}
+var d={};try{d=JSON.parse(window.name||"{}")}catch(e){d={}}if(typeof d!=="object"||!d)d={};
+function y(){try{window.name=JSON.stringify(d)}catch(e){}}
+var depo={getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?String(d[k]):null},setItem:function(k,v){d[k]=String(v);y()},
+removeItem:function(k){delete d[k];y()},clear:function(){d={};y()},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}};
+try{Object.defineProperty(window,"localStorage",{value:depo,configurable:false});Object.defineProperty(window,"sessionStorage",{value:depo,configurable:false})}catch(e){}
+})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Valens Concierge · Yapay zekâ misafir asistanı</title>
+<style>
+:root{--a:#c07a4f;--a2:#e2a77c;--z:#f4efe8;--k:#fff;--y:#1f2329;--s:#7b7f86;--g:#14181f}
+*{box-sizing:border-box}html,body{height:100%}body{margin:0;font:15.5px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(1200px 600px at 80% -10%,#f6d5bb,transparent),linear-gradient(160deg,#1b2130,#3b2a2a);color:var(--y);display:flex;justify-content:center}
+.uygulama{width:100%;max-width:460px;height:100%;display:flex;flex-direction:column;background:var(--z);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+@media(min-width:700px){body{align-items:center;padding:24px}.uygulama{height:min(860px,calc(100vh - 48px));border-radius:28px;overflow:hidden}}
+header{background:var(--g);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.avatar{width:44px;height:44px;border-radius:50%;background:conic-gradient(from 200deg,var(--a),var(--a2),var(--a));display:grid;place-items:center;font-weight:800;color:#1a1208;flex:none}
+header b{display:block}header small{opacity:.75;display:flex;align-items:center;gap:6px}header small::before{content:"";width:8px;height:8px;border-radius:50%;background:#46d18b}
+.sim{margin-left:auto;font:700 10.5px system-ui;letter-spacing:.08em;background:#fde68a;color:#7a4b00;padding:4px 8px;border-radius:999px}
+.akis>*{flex-shrink:0}.akis{flex:1;min-height:0;overflow-y:auto;padding:16px 14px 8px;display:flex;flex-direction:column;gap:8px;scroll-behavior:smooth}
+.gun{align-self:center;font-size:12px;color:var(--s);background:rgba(0,0,0,.05);padding:2px 10px;border-radius:999px}
+.m{max-width:84%;padding:10px 13px;border-radius:18px;white-space:pre-line;animation:gel .18s ease-out}
+.m.b{background:var(--k);border-bottom-left-radius:6px;box-shadow:0 1px 1px rgba(0,0,0,.04)}
+.m.k{align-self:flex-end;background:var(--a);color:#fff;border-bottom-right-radius:6px}
+@keyframes gel{from{opacity:0;transform:translateY(6px)}}
+.yaziyor{align-self:flex-start;background:var(--k);border-radius:18px;padding:12px 14px;display:flex;gap:4px}
+.yaziyor i{width:7px;height:7px;border-radius:50%;background:#c9c2b8;animation:z 1s infinite}.yaziyor i:nth-child(2){animation-delay:.15s}.yaziyor i:nth-child(3){animation-delay:.3s}
+@keyframes z{50%{transform:translateY(-4px);opacity:.5}}
+.kart{background:var(--k);border-radius:18px;overflow:hidden;max-width:88%;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.kart .bas{background:linear-gradient(135deg,#2a3550,#c07a4f);color:#fff;padding:14px}.kart .ic{padding:12px 14px}
+.kart dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0;font-size:14px}.kart dt{color:var(--s)}.kart dd{margin:0;text-align:right}
+.kart button{width:100%;min-height:46px;border:0;border-top:1px solid #eee;background:#fff;color:var(--a);font:700 15px system-ui;cursor:pointer}
+.cipler{display:flex;gap:8px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}.cipler::-webkit-scrollbar{display:none}
+.cip{white-space:nowrap;border:1.5px solid #e4d6c6;background:#fff;color:#6b3f2a;border-radius:999px;padding:8px 14px;min-height:40px;font:600 14px system-ui;cursor:pointer}
+form{display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #eadfd2}
+input{flex:1;min-height:48px;border-radius:24px;border:1.5px solid #e4d6c6;padding:0 16px;font:16px system-ui;background:#fbf8f4}
+.gonder{width:48px;height:48px;border-radius:50%;border:0;background:var(--a);color:#fff;font-size:20px;cursor:pointer}
+.bilgi{font-size:12px;color:var(--s);text-align:center;padding:0 16px 8px}
+</style>
+</head>
+<body>
+<div class="uygulama">
+  <header><div class="avatar">V</div><div><b>Valens Concierge</b><small>Çevrimiçi · genellikle anında yanıt</small></div><span class="sim" data-testid="simulasyon">SİMÜLASYON</span></header>
+  <div class="akis" id="akis" data-testid="akis" aria-live="polite"><span class="gun">Bugün</span></div>
+  <p class="bilgi">Prototip: yanıtlar kural tabanlıdır, hiçbir veri gönderilmez. Canlı sürümde otelin onayladığı bilgilerle çalışan yapay zekâ ve resepsiyona canlı devir kullanılır.</p>
+  <div class="cipler" id="cipler"></div>
+  <form id="f" data-testid="sohbet-form"><input id="g" placeholder="Mesajınızı yazın…" autocomplete="off" data-testid="girdi" aria-label="Mesaj"><button class="gonder" aria-label="Gönder" data-testid="gonder">➤</button></form>
+</div>
+<script>
+(function () {
+  const ODALAR = [["Klasik Oda", 3400], ["Edebiyat Odası", 5200], ["Ekspres Süit", 6400], ["Haliç Balkonlu Oda", 7300]];
+  const tl = n => new Intl.NumberFormat("tr-TR").format(n) + " TL", akis = document.getElementById("akis");
+  let durum = null, rez = {};
+  const CIPLER = { bas: ["Oda tipleri", "Rezervasyon yap", "Kahvaltı saatleri", "Havalimanı transferi", "Resepsiyona bağlan"], oda: ODALAR.map(o => o[0]) };
+  function cip(liste) {
+    const c = document.getElementById("cipler"); c.replaceChildren();
+    liste.forEach((t, i) => { const b = document.createElement("button"); b.className = "cip"; b.type = "button"; b.textContent = t; b.dataset.testid = "cip-" + i; b.addEventListener("click", () => gonder(t)); c.appendChild(b); });
+  }
+  function ekle(t, kim) { const d = document.createElement("div"); d.className = "m " + kim; d.textContent = t; d.dataset.testid = kim === "b" ? "bot" : "kullanici"; akis.appendChild(d); akis.scrollTop = akis.scrollHeight; }
+  function kartEkle(r) {
+    const k = document.createElement("div"); k.className = "kart"; k.dataset.testid = "rez-kart";
+    const n = Math.max(1, r.gece), f = ODALAR.find(o => o[0] === r.oda)[1];
+    k.innerHTML = `<div class="bas"><b>Rezervasyon özeti</b><br><small>Onay bekliyor · prototip</small></div><div class="ic"><dl><dt>Oda</dt><dd>${r.oda}</dd><dt>Tarih</dt><dd>${r.tarih}</dd><dt>Misafir</dt><dd>${r.kisi}</dd><dt>Tahmini tutar</dt><dd>${tl(f * n)}</dd></dl></div>`;
+    const b = document.createElement("button"); b.textContent = "Talebi onayla"; b.dataset.testid = "kart-onay";
+    b.addEventListener("click", () => { b.disabled = true; b.textContent = "Onaylandı ✓"; yanitla("Talebiniz oluşturuldu: VC-" + Math.random().toString(36).slice(2, 6).toUpperCase() + "\nSimülasyon: canlı sistemde müsaitlik doğrulanır ve onay e-postası gönderilir."); cip(CIPLER.bas); });
+    k.appendChild(b); akis.appendChild(k); akis.scrollTop = akis.scrollHeight;
+  }
+  function yanitla(t) {
+    const y = document.createElement("div"); y.className = "yaziyor"; y.innerHTML = "<i></i><i></i><i></i>"; akis.appendChild(y); akis.scrollTop = akis.scrollHeight;
+    setTimeout(() => { y.remove(); ekle(t, "b"); }, 420);
+  }
+  function cevap(t) {
+    const k = t.toLocaleLowerCase("tr");
+    if (durum === "tarih") { rez.tarih = t; rez.gece = (t.match(/\d+/g) || []).length >= 2 ? Math.max(1, +t.match(/\d+/g)[1] - +t.match(/\d+/g)[0]) : 2; durum = "kisi"; cip(["1", "2", "3"]); return "Kaç kişi konaklayacaksınız?"; }
+    if (durum === "kisi") { rez.kisi = t.replace(/\D/g, "") || "2"; durum = "oda"; cip(CIPLER.oda); return "Harika. Hangi odayı tercih edersiniz?"; }
+    if (durum === "oda") { const o = ODALAR.find(x => k.includes(x[0].toLocaleLowerCase("tr").split(" ")[0])); if (!o) return "Listedeki odalardan birini seçer misiniz?"; rez.oda = o[0]; durum = null; setTimeout(() => kartEkle(rez), 500); return "Özetinizi hazırladım:"; }
+    if (/rezervasyon|oda ayır|müsait|book/.test(k)) { durum = "tarih"; rez = {}; cip(["12–14 Aralık", "20–23 Aralık", "Hafta sonu"]); return "Memnuniyetle! Giriş ve çıkış tarihlerinizi yazar mısınız? (ör. 12–14 Aralık)"; }
+    if (/oda tip|odalar|oda\b/.test(k)) return "Odalarımız:\n" + ODALAR.map(([a, f]) => `• ${a} · ${tl(f)}'den (örnek)`).join("\n");
+    if (/kahvalt/.test(k)) return "Kahvaltı 07:00–10:30 arasında mahalle kahvaltısı olarak sunulur (örnek saat).";
+    if (/transfer|havaliman/.test(k)) return "Havalimanı transferi tek yön 1.900 TL'den ayarlanabilir (örnek). Rezervasyonunuza ekleyebilirim.";
+    if (/resepsiyon|insan|canlı|yetkili/.test(k)) return "Sizi resepsiyona aktarıyorum… (Simülasyon: canlı sürümde konuşma geçmişiyle birlikte görevliye devredilir.)";
+    if (/teras|bar/.test(k)) return "Teras Bar her akşam 17:00'den itibaren açıktır (örnek). Masa ayırtmamı ister misiniz?";
+    return "Bu konuda kesin bilgim yok; yanlış yönlendirmemek için sorunuzu resepsiyona iletebilirim. İster misiniz?";
+  }
+  function gonder(t) { if (!t.trim()) return; ekle(t, "k"); yanitla(cevap(t)); }
+  document.getElementById("f").addEventListener("submit", e => { e.preventDefault(); const g = document.getElementById("g"); gonder(g.value); g.value = ""; });
+  ekle("Merhaba, Valens Pera'ya hoş geldiniz! Oda, rezervasyon, kahvaltı ya da transfer konusunda yardımcı olabilirim.", "b");
+  cip(CIPLER.bas);
+})();
+</script>
+</body>
+</html>

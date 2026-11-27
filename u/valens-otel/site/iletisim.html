@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'none'; frame-src 'none'; worker-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'"><meta name="robots" content="noindex, nofollow"><script>(function(){
+if(self.origin!=="null"){var p=location.pathname.split("/");var s=p.pop()||"index.html";location.replace(p.slice(0,-1).join("/")+"/?s="+encodeURIComponent(s)+location.hash);return}
+var d={};try{d=JSON.parse(window.name||"{}")}catch(e){d={}}if(typeof d!=="object"||!d)d={};
+function y(){try{window.name=JSON.stringify(d)}catch(e){}}
+var depo={getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?String(d[k]):null},setItem:function(k,v){d[k]=String(v);y()},
+removeItem:function(k){delete d[k];y()},clear:function(){d={};y()},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}};
+try{Object.defineProperty(window,"localStorage",{value:depo,configurable:false});Object.defineProperty(window,"sessionStorage",{value:depo,configurable:false})}catch(e){}
+})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>İletişim · Valens Pera</title>
+<link rel="stylesheet" href="assets/stil.css">
+</head>
+<body>
+<header class="site-ust"><div class="kap">
+  <a class="marka" href="index.html"><span data-gorsel="logo"></span><span><b>VALENS</b><small>PERA · İSTANBUL</small></span></a>
+  <button class="menu-dugme" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+  <nav class="menu"><a href="index.html">Ana sayfa</a><a href="odalar.html">Odalar</a><a href="deneyimler.html">Deneyimler</a><a href="iletisim.html" aria-current="page">İletişim</a><a class="dugme" href="rezervasyon.html">Rezervasyon</a></nav>
+</div></header>
+
+<section class="bolum" style="padding-top:56px"><div class="kap">
+  <span class="ust-not">Bize ulaşın</span><h1 style="font-size:clamp(32px,5vw,52px)">İletişim ve konum</h1>
+  <div class="rez-duzen" style="margin-top:20px">
+    <form class="form-izgara" id="form" novalidate data-testid="iletisim-form">
+      <div class="alan"><label for="ad">Ad soyad</label><input id="ad" data-testid="i-ad" autocomplete="off"></div>
+      <div class="alan"><label for="ep">E-posta</label><input id="ep" type="email" data-testid="i-eposta" autocomplete="off"></div>
+      <div class="alan tam"><label for="konu">Konu</label><select id="konu"><option>Genel bilgi</option><option>Grup / etkinlik</option><option>Rezervasyon değişikliği</option></select></div>
+      <div class="alan tam"><label for="mesaj">Mesajınız</label><textarea id="mesaj" data-testid="i-mesaj"></textarea></div>
+      <div class="hata tam" id="hata"></div>
+      <p class="tam"><button class="dugme" data-testid="i-gonder">Mesajı gönder</button></p>
+      <p class="tam not-ornek">Prototip: mesaj gönderilmez. Canlı sistemde otelin e-posta/CRM altyapısına iletilir.</p>
+    </form>
+    <aside><div class="kart"><div data-gorsel="harita"></div><div class="i"><b>Valens Pera (kurgusal)</b><span>Temsili adres: Beyoğlu, İstanbul</span><span>Telefon ve e-posta canlı sistemde eklenir.</span></div></div></aside>
+  </div>
+</div></section>
+
+<section class="bolum kum" id="sss"><div class="kap" style="max-width:820px">
+  <span class="ust-not">Yardım</span><h2>Sık sorulan sorular</h2>
+  <details><summary>Giriş ve çıkış saatleri nedir?</summary><p>Giriş 14:00, çıkış 12:00 (örnek). Erken giriş müsaitliğe bağlıdır.</p></details>
+  <details><summary>Evcil hayvan kabul ediyor musunuz?</summary><p>Küçük ırklar için önceden bilgi verilmesi koşuluyla (örnek politika).</p></details>
+  <details><summary>Otopark var mı?</summary><p>Yakın otoparkla anlaşmalı vale hizmeti (örnek).</p></details>
+  <details><summary>İptal koşulları nelerdir?</summary><p>Girişten 72 saat öncesine kadar ücretsiz iptal (örnek koşul).</p></details>
+</div></section>
+
+<footer class="site-alt"><div class="kap"><div class="alt-cizgi" style="border:0;margin:0;padding:0"><span>© <span data-yil></span> Valens Pera (kurgusal)</span><a href="rezervasyon.html">Rezervasyon</a></div></div></footer>
+<script src="assets/gorseller.js"></script>
+<script src="assets/uygulama.js"></script>
+<script>
+(function () {
+  const V = window.VALENS, $ = id => document.getElementById(id);
+  $("form").addEventListener("submit", e => {
+    e.preventDefault();
+    if ($("ad").value.trim().length < 3) { $("hata").textContent = "Ad soyad girin."; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($("ep").value.trim())) { $("hata").textContent = "Geçerli bir e-posta girin."; return; }
+    if ($("mesaj").value.trim().length < 10) { $("hata").textContent = "Mesajınız en az 10 karakter olmalı."; return; }
+    $("hata").textContent = ""; e.target.reset(); V.toast("Mesajınız alındı. Prototip: gönderim yapılmadı.");
+  });
+})();
+</script>
+</body>
+</html>
