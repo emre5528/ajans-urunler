@@ -1,0 +1,46 @@
+{
+ "kod": "UR-09fe7e13",
+ "durum": "basarisiz",
+ "baslangic": "2026-11-28T11:38:59+00:00",
+ "guncelleme": "2026-11-28T11:48:35+00:00",
+ "tur": "DEMO · kurgusal ürün · statik prototip",
+ "asamalar": [
+  {
+   "ad": "plan",
+   "durum": "tamamlandi",
+   "not": "Nefes Atölye Pilates · Spor salonu / stüdyo",
+   "zaman": "2026-11-28T11:39:07+00:00"
+  },
+  {
+   "ad": "arastirma",
+   "durum": "tamamlandi",
+   "not": "Gemini: 28 madde",
+   "zaman": "2026-11-28T11:39:12+00:00"
+  },
+  {
+   "ad": "iskele",
+   "durum": "tamamlandi",
+   "not": "OFL fontlar, bileşenler, brif",
+   "zaman": "2026-11-28T11:39:20+00:00"
+  },
+  {
+   "ad": "fotograf",
+   "durum": "tamamlandi",
+   "not": "9 lisansı doğrulanmış CC0 fotoğraf",
+   "zaman": "2026-11-28T11:40:17+00:00"
+  },
+  {
+   "ad": "uretim",
+   "durum": "basarisiz",
+   "not": "AsamaHatasi: Claude kullanım limitine ulaşıldı; limit sıfırlanınca talebi yeniden gönderin",
+   "zaman": "2026-11-28T11:48:35+00:00"
+  }
+ ],
+ "url": null,
+ "urun": {
+  "slug": "nefes-atolye",
+  "ad": "Nefes Atölye Pilates",
+  "sektor": "spor"
+ },
+ "hata": "uretim: Claude kullanım limitine ulaşıldı; limit sıfırlanınca talebi yeniden gönderin"
+}
