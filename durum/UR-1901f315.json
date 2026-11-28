@@ -1,8 +1,8 @@
 {
  "kod": "UR-1901f315",
- "durum": "yayin_bekliyor",
+ "durum": "tamamlandi",
  "baslangic": "2026-11-28T10:03:03+00:00",
- "guncelleme": "2026-11-28T13:30:18+03:00",
+ "guncelleme": "2026-11-28T13:31:37+03:00",
  "tur": "DEMO · kurgusal ürün · statik prototip",
  "asamalar": [
   {
@@ -76,6 +76,12 @@
    "durum": "tamamlandi",
    "not": "CI imzalı ürün; yayın adımı bu sefer oturumdan (deploy key henüz kurulmadı)",
    "zaman": "2026-11-28T13:30:18+03:00"
+  },
+  {
+   "ad": "dogrulama",
+   "durum": "tamamlandi",
+   "not": "HTTPS · mobil 33 / masaüstü 33 adım",
+   "zaman": "2026-11-28T13:31:37+03:00"
   }
  ],
  "url": "https://emre5528.github.io/ajans-urunler/u/disdurak-moda/",
