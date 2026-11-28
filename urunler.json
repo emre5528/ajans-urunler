@@ -1,12 +1,33 @@
 {
- "guncelleme": "2026-11-27T23:10:22+03:00",
- "not": "Tüm ürünler statik etkileşimli prototiptir; kurgusal örnek işletmeler kullanılır. Sunucu/API gerektiren canlı özellikler her üründe ayrıca listelenmiştir.",
+ "guncelleme": "2026-11-28T08:27:01+03:00",
+ "not": "Tüm ürünler statik etkileşimli prototiptir; kurgusal örnek işletmeler kullanılır. Fotoğraflar lisansı doğrulanmış temsili görsellerdir. Sunucu/API gerektiren canlı özellikler her üründe ayrıca listelenmiştir.",
  "urunler": [
+  {
+   "slug": "mavna-lokanta",
+   "ad": "Mavna Lokanta · Restoran web sitesi",
+   "tur": "web_sitesi",
+   "aciklama": "Lisanslı gerçek fotoğraflarla 5 sayfalık restoran sitesi: diyet/alerjen filtreli menü, porsiyon ve yan seçenekli yemek detayı, sepet ve mutfak kapasiteli gel-al saati, doluluklu masa rezervasyonu, canlı açık/kapalı durumu.",
+   "sektor": "restoran",
+   "uretim": 2,
+   "statik": true,
+   "canli_icin": [
+    "Sipariş ve ödeme altyapısı",
+    "Masa rezervasyon sistemi (ör. kendi veritabanı)",
+    "Mutfak ekranı / POS entegrasyonu",
+    "Alan adı ve barındırma"
+   ],
+   "sayfa": 5,
+   "url": "https://emre5528.github.io/ajans-urunler/u/mavna-lokanta/",
+   "renk": "#10232e",
+   "simge": "M"
+  },
   {
    "slug": "valens-asistan",
    "ad": "Valens Concierge · Yapay zekâ misafir asistanı",
    "tur": "ai_asistan",
    "aciklama": "Sohbetle rezervasyon talebi, oda bilgisi, transfer ve resepsiyona devir (açıkça etiketli simülasyon).",
+   "sektor": null,
+   "uretim": null,
    "statik": true,
    "canli_icin": [
     "Yapay zekâ model API'si (kullanım başına ücretli olabilir)",
@@ -21,9 +42,11 @@
   },
   {
    "slug": "valens-otel",
-   "ad": "Valens Pera · Otel web sitesi",
+   "ad": "Valens Pera · Butik otel web sitesi",
    "tur": "web_sitesi",
-   "aciklama": "5 sayfalık butik otel sitesi: odalar ve filtre, 3 adımlı rezervasyon, deneyimler, iletişim.",
+   "aciklama": "Lisanslı gerçek fotoğraflarla 5 sayfalık butik otel sitesi: oda galerisi ve tam ekran görüntüleyici, fiyatlı müsaitlik takvimi, şeffaf fiyat dökümü, 5 adımlı rezervasyon ve takvim dosyası.",
+   "sektor": "otel",
+   "uretim": 2,
    "statik": true,
    "canli_icin": [
     "Otelin rezervasyon motoru / kanal yöneticisi bağlantısı (müsaitlik ve fiyat)",
@@ -33,7 +56,7 @@
    ],
    "sayfa": 5,
    "url": "https://emre5528.github.io/ajans-urunler/u/valens-otel/",
-   "renk": "#c07a4f",
+   "renk": "#1a1411",
    "simge": "V"
   },
   {
@@ -41,6 +64,8 @@
    "ad": "Misafir yolculuğu otomasyonu",
    "tur": "otomasyon",
    "aciklama": "Rezervasyon onayından yorum isteğine 5 adımlı, izne dayalı e-posta/WhatsApp akışı; izin yoksa pazarlama adımı atlanır.",
+   "sektor": null,
+   "uretim": null,
    "statik": true,
    "canli_icin": [
     "E-posta gönderim servisi (SMTP, SPF/DKIM)",
@@ -59,6 +84,8 @@
    "ad": "Valens Operasyon · Otel yönetim paneli",
    "tur": "yonetim_paneli",
    "aciklama": "Doluluk, oda takvimi, çift rezervasyon engelli kayıt, housekeeping, görev panosu, stok ve raporlar.",
+   "sektor": null,
+   "uretim": null,
    "statik": true,
    "canli_icin": [
     "PMS / kanal yöneticisi entegrasyonu",
@@ -76,6 +103,8 @@
    "ad": "Kampanya Stüdyosu · reklam çalışması",
    "tur": "reklam",
    "aciklama": "Google arama ve Instagram reklam önizlemeleri, karakter sınırı denetimi, A/B varyantı, tahmini medya planı.",
+   "sektor": null,
+   "uretim": null,
    "statik": true,
    "canli_icin": [
     "Yetkili Google Ads ve Meta reklam hesabı",
@@ -93,6 +122,8 @@
    "ad": "Müşteri sunumu · dijital büyüme önerisi",
    "tur": "sunum",
    "aciklama": "6 slaytlık mobil sunum: mevcut durum, rakipler, çalışan prototip bağlantıları, tahmini yatırım ve sonraki adımlar.",
+   "sektor": null,
+   "uretim": null,
    "statik": true,
    "canli_icin": [
     "Gerçek işletme için: müşteriye özel ölçümler ve onaylı rakip verisi",

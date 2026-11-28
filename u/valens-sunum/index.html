@@ -1,15 +1,37 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; frame-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#3a2a2a">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'> <rect width='64' height='64' rx='14' fill='%233a2a2a'/><text x='32' y='42' font-size='30' text-anchor='middle' fill='white' font-family='sans-serif'>▶</text></svg>"><title>Müşteri sunumu · dijital büyüme önerisi</title>
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 64 64&#x27;&gt; &lt;rect width=&#x27;64&#x27; height=&#x27;64&#x27; rx=&#x27;14&#x27; fill=&#x27;%233a2a2a&#x27;/&gt;&lt;text x=&#x27;32&#x27; y=&#x27;42&#x27; font-size=&#x27;30&#x27; text-anchor=&#x27;middle&#x27; fill=&#x27;white&#x27; font-family=&#x27;sans-serif&#x27;&gt;▶&lt;/text&gt;&lt;/svg&gt;"><title>Müşteri sunumu · dijital büyüme önerisi</title>
 <style>html,body{margin:0;height:100%;background:#3a2a2a;overflow:hidden}
 .serit{position:fixed;top:0;left:0;right:0;height:26px;line-height:26px;display:block;text-align:center;
 background:#0b0f14;color:#fde68a;font:600 11.5px/1 system-ui,-apple-system,sans-serif;letter-spacing:.2px;z-index:2;
 padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-top:env(safe-area-inset-top)}
-iframe{position:fixed;top:calc(26px + env(safe-area-inset-top));left:0;width:100%;height:calc(100% - 26px - env(safe-area-inset-top));border:0;background:#fff}</style></head>
+iframe{position:fixed;top:calc(26px + env(safe-area-inset-top));left:0;width:100%;height:calc(100% - 26px - env(safe-area-inset-top));border:0;background:#fff}
+.hata{position:fixed;inset:40% 10% auto;color:#fff;font:15px system-ui;text-align:center}</style></head>
 <body><div class="serit" data-testid="yayin-serit">DEMO · Statik prototip · Kurgusal işletme · Canlı sistem değil</div>
-<iframe id="u" data-testid="urun-cercevesi" title="Müşteri sunumu · dijital büyüme önerisi" sandbox="allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-downloads"
-referrerpolicy="no-referrer" src="site/index.html"></iframe>
-<script>(function(){var q=new URLSearchParams(location.search).get("s");
-if(q&&/^[a-z0-9-]+\.html$/.test(q))document.getElementById("u").src="site/"+q+location.hash;})();</script></body></html>
+<iframe id="u" data-testid="urun-cercevesi" title="Müşteri sunumu · dijital büyüme önerisi" sandbox="allow-scripts allow-forms allow-modals allow-downloads" referrerpolicy="no-referrer"></iframe>
+<script>(function(){"use strict";
+var KABUK="<meta http-equiv=\"Content-Security-Policy\" content=\"connect-src 'none'; frame-src 'none'; worker-src 'none'; object-src 'none'; manifest-src 'none'; form-action 'none'; base-uri 'none'\"><meta name=\"robots\" content=\"noindex, nofollow\"><script>(function(){var d=__DEPO__;if(typeof d!==\"object\"||!d)d={};\nfunction y(){try{parent.postMessage({ajans:1,tip:\"depo\",veri:d},\"*\")}catch(e){}}\nvar depo={getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?String(d[k]):null},setItem:function(k,v){d[k]=String(v);y()},\nremoveItem:function(k){delete d[k];y()},clear:function(){d={};y()},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}};\ntry{Object.defineProperty(window,\"localStorage\",{value:depo,configurable:false});Object.defineProperty(window,\"sessionStorage\",{value:depo,configurable:false})}catch(e){}\naddEventListener(\"click\",function(e){if(e.defaultPrevented)return;var a=e.target&&e.target.closest&&e.target.closest(\"a[href]\");if(!a||a.hasAttribute(\"download\"))return;\nvar h=a.getAttribute(\"href\");if(!h||h.charAt(0)===\"#\"||/^(mailto|tel|blob|data):/i.test(h))return;e.preventDefault();\nparent.postMessage({ajans:1,tip:\"git\",href:h},\"*\")},false);\nvar hs=__HASH__;try{Object.defineProperty(window,\"AJANS_HASH\",{value:hs,configurable:false})}catch(e){}\nif(hs)addEventListener(\"load\",function(){var t=document.getElementById(hs.slice(1));if(t)t.scrollIntoView()});\n})();<\/script>", cer=document.getElementById("u"), anahtar="ajans-urun:valens-sunum", S={}, depo={};
+var kok=location.pathname.replace(/[^/]*$/,""), koleksiyon=kok.replace(/[^/]+\/$/,"");
+try{depo=JSON.parse(sessionStorage.getItem(anahtar)||"{}")||{}}catch(e){depo={}}
+function js(x){return JSON.stringify(x).replace(/</g,"\\u003c")}
+function ac(ad,hash,ekle){if(!Object.prototype.hasOwnProperty.call(S,ad))ad="index.html";
+ if(!/^#[A-Za-z0-9_-]{1,60}$/.test(hash||""))hash="";
+ var deger={__DEPO__:js(depo),__HASH__:js(hash)};   // tek geçiş: kullanıcı verisindeki "__HASH__" şablonu bozamaz
+ cer.srcdoc=KABUK.replace(/__DEPO__|__HASH__/g,function(k){return deger[k]})+S[ad].replace(/^\s*<!doctype[^>]*>/i,"");
+ var q="?s="+encodeURIComponent(ad)+hash;if(ekle)history.pushState({ad:ad},"",q);else history.replaceState({ad:ad},"",q)}
+addEventListener("message",function(e){if(e.source!==cer.contentWindow)return;var d=e.data;if(!d||d.ajans!==1)return;
+ if(d.tip==="depo"&&d.veri&&typeof d.veri==="object"){var m=JSON.stringify(d.veri);if(m.length<400000){depo=d.veri;try{sessionStorage.setItem(anahtar,m)}catch(x){}}}
+ else if(d.tip==="git"&&typeof d.href==="string"&&d.href.length<500){var u;try{u=new URL(d.href,location.origin+kok)}catch(x){return}
+  if(u.origin!==location.origin)return;
+  var ic=u.pathname.slice(kok.length);
+  if(u.pathname.indexOf(kok)===0&&/^[a-z0-9-]+\.html$/.test(ic))ac(ic,u.hash,true);
+  else if(u.pathname===kok)ac("index.html",u.hash,true);
+  else if(u.pathname.indexOf(koleksiyon)===0&&/^[a-z0-9-]+\/$/.test(u.pathname.slice(koleksiyon.length)))location.assign(u.pathname);}
+});
+addEventListener("popstate",function(){var p=new URLSearchParams(location.search);ac(p.get("s")||"index.html",location.hash,false)});
+fetch("sayfalar.json",{cache:"no-cache",credentials:"omit"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(v){S=v.sayfalar||{};
+ var p=new URLSearchParams(location.search).get("s");ac(p&&/^[a-z0-9-]+\.html$/.test(p)?p:"index.html",location.hash,false)})
+ .catch(function(){var h=document.createElement("p");h.className="hata";h.textContent="Ürün yüklenemedi. Sayfayı yenileyin.";document.body.appendChild(h)});
+})();</script></body></html>
