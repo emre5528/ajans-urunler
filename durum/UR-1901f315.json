@@ -1,0 +1,87 @@
+{
+ "kod": "UR-1901f315",
+ "durum": "yayin_bekliyor",
+ "baslangic": "2026-11-28T10:03:03+00:00",
+ "guncelleme": "2026-11-28T13:30:18+03:00",
+ "tur": "DEMO · kurgusal ürün · statik prototip",
+ "asamalar": [
+  {
+   "ad": "plan",
+   "durum": "tamamlandi",
+   "not": "Dişdurak Moda · Sağlık / diş / estetik klinik",
+   "zaman": "2026-11-28T10:03:10+00:00"
+  },
+  {
+   "ad": "arastirma",
+   "durum": "tamamlandi",
+   "not": "Gemini: 32 madde",
+   "zaman": "2026-11-28T10:03:13+00:00"
+  },
+  {
+   "ad": "iskele",
+   "durum": "tamamlandi",
+   "not": "OFL fontlar, bileşenler, brif",
+   "zaman": "2026-11-28T10:03:14+00:00"
+  },
+  {
+   "ad": "fotograf",
+   "durum": "tamamlandi",
+   "not": "11 lisansı doğrulanmış CC0 fotoğraf",
+   "zaman": "2026-11-28T10:03:56+00:00"
+  },
+  {
+   "ad": "uretim",
+   "durum": "tamamlandi",
+   "not": "6 sayfa · 78 adım",
+   "zaman": "2026-11-28T10:18:55+00:00"
+  },
+  {
+   "ad": "kalite",
+   "durum": "tamamlandi",
+   "not": "6 sayfa × 2 cihaz",
+   "zaman": "2026-11-28T10:24:30+00:00"
+  },
+  {
+   "ad": "gorsel_inceleme",
+   "durum": "tamamlandi",
+   "not": "Kritik kusur görmedim. İnceleme yalnızca ozet-mobil.png ve ozet-masaustu.png üzerinden yapıldı. Tek sayfa görüntülerini açmadım.; Tipografi hiyerarşisi tutarlı: serif başlıklar, küçük büyük harfli etiketler ve sakin yeşil, krem, lacivert paleti. Kartlar ve düğmeler sayfalar arasında uyumlu.",
+   "zaman": "2026-11-28T10:24:46+00:00"
+  },
+  {
+   "ad": "teknik_inceleme",
+   "durum": "tamamlandi",
+   "not": "Claude opus (ayrı salt-okunur oturum; Codex kimlik bilgisi yok)",
+   "zaman": "2026-11-28T10:25:44+00:00"
+  },
+  {
+   "ad": "senaryo",
+   "durum": "tamamlandi",
+   "not": "adımlar: {'mobil': 33, 'masaustu': 33}",
+   "zaman": "2026-11-28T10:26:03+00:00"
+  },
+  {
+   "ad": "testler",
+   "durum": "tamamlandi",
+   "not": "Ran 89 tests in 107.352s · sys:1: ResourceWarning: unclosed <socket.socket fd=5, family=2, type=1, proto=0, laddr=('127.0.0.1', 54149)>",
+   "zaman": "2026-11-28T10:27:51+00:00"
+  },
+  {
+   "ad": "imza",
+   "durum": "tamamlandi",
+   "not": "kalite onayı CI'da HMAC ile imzalandı",
+   "zaman": "2026-11-28T10:27:51+00:00"
+  },
+  {
+   "ad": "yayin",
+   "durum": "tamamlandi",
+   "not": "CI imzalı ürün; yayın adımı bu sefer oturumdan (deploy key henüz kurulmadı)",
+   "zaman": "2026-11-28T13:30:18+03:00"
+  }
+ ],
+ "url": "https://emre5528.github.io/ajans-urunler/u/disdurak-moda/",
+ "urun": {
+  "slug": "disdurak-moda",
+  "ad": "Dişdurak Moda",
+  "sektor": "klinik"
+ }
+}

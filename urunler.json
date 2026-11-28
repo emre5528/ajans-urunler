@@ -1,7 +1,29 @@
 {
- "guncelleme": "2026-11-28T08:27:01+03:00",
+ "guncelleme": "2026-11-28T13:30:18+03:00",
  "not": "Tüm ürünler statik etkileşimli prototiptir; kurgusal örnek işletmeler kullanılır. Fotoğraflar lisansı doğrulanmış temsili görsellerdir. Sunucu/API gerektiren canlı özellikler her üründe ayrıca listelenmiştir.",
  "urunler": [
+  {
+   "slug": "disdurak-moda",
+   "ad": "Dişdurak Moda",
+   "tur": "web_sitesi",
+   "aciklama": "Kadıköy Moda'da kurgusal, sakin ve premium bir diş kliniği sitesi: süre ve aşamalarıyla tedavi rehberi, hekim profilleri, dört adımlı çevrim içi randevu, SSS, WhatsApp simülasyonu, harita ve ulaşım bilgisi.",
+   "sektor": "klinik",
+   "uretim": 2,
+   "statik": true,
+   "canli_icin": [
+    "Randevu veritabanı, hekim takvimi ve gerçek zamanlı doluluk (şu an doluluk örnek veridir)",
+    "KVKK uyumlu sağlık verisi saklama, aydınlatma metni ve açık rıza kaydı; SSL/TLS ve erişim günlükleri",
+    "SMS, e-posta ve WhatsApp Business hattı ile randevu onayı ve hatırlatma",
+    "Hekimlerin gerçek diploma, uzmanlık belgesi ve TDB kayıtları; yazılı izinle gerçek fotoğraflar",
+    "Gerçek klinik adresi, telefonu, harita bağlantısı ve çalışma saatleri",
+    "Sağlık Bakanlığı reklam mevzuatı ve ilgili meslek odası kurallarına göre hukuki içerik denetimi",
+    "Hasta portalı (tedavi geçmişi) ve anlaşmalı sigorta listesi"
+   ],
+   "sayfa": 6,
+   "url": "https://emre5528.github.io/ajans-urunler/u/disdurak-moda/",
+   "renk": "#14323f",
+   "simge": "D"
+  },
   {
    "slug": "mavna-lokanta",
    "ad": "Mavna Lokanta · Restoran web sitesi",
