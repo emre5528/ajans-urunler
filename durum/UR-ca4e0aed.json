@@ -1,0 +1,38 @@
+{
+ "kod": "UR-ca4e0aed",
+ "durum": "basarisiz",
+ "baslangic": "2026-11-29T21:04:53+00:00",
+ "guncelleme": "2026-11-29T21:05:02+00:00",
+ "tur": "DEMO · kurgusal ürün · statik prototip",
+ "asamalar": [
+  {
+   "ad": "plan",
+   "durum": "basarisiz",
+   "not": "ClaudeHatasi: model_yaniti_dogrulanamadi",
+   "zaman": "2026-11-29T21:05:02+00:00"
+  }
+ ],
+ "url": null,
+ "urun": null,
+ "olcum": {
+  "cagri": 1,
+  "sure_s": 9.2,
+  "adim": 2,
+  "girdi": 2,
+  "cikti": 976,
+  "onbellek_okuma": 0,
+  "onbellek_yazma": 4645,
+  "api_esdegeri_usd": 0.0283,
+  "toplam_token": 5623,
+  "not": "Abonelik (OAuth) kullanımı; API eşdeğeri faturalanmaz."
+ },
+ "olcum_asama": {
+  "plan": {
+   "sure_s": 9.2,
+   "toplam_token": 5623,
+   "cagri": 1,
+   "adim": 2
+  }
+ },
+ "hata": "plan: model_yaniti_dogrulanamadi"
+}
