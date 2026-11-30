@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-28T13:30:18+03:00",
+ "guncelleme": "2026-11-30T08:24:25+00:00",
  "not": "Tüm ürünler statik etkileşimli prototiptir; kurgusal örnek işletmeler kullanılır. Fotoğraflar lisansı doğrulanmış temsili görsellerdir. Sunucu/API gerektiren canlı özellikler her üründe ayrıca listelenmiştir.",
  "urunler": [
   {
@@ -42,6 +42,29 @@
    "url": "https://emre5528.github.io/ajans-urunler/u/mavna-lokanta/",
    "renk": "#10232e",
    "simge": "M"
+  },
+  {
+   "slug": "nova-pera-otel",
+   "ad": "Nova Pera 3D Otel",
+   "tur": "web_sitesi",
+   "aciklama": "Kurgusal Nova Pera 3D Otel için statik prototip: döndürülebilir WebGL oda önizlemesi (fotoğraf turu ve metin yedekli), housekeeping dijital ikiz simülasyonu, şeffaf fiyat dökümlü rezervasyon akışı ve simüle reklam analitiği paneli. Koyu gri ve altın tema, mobil öncelikli.",
+   "sektor": "otel",
+   "uretim": 2,
+   "statik": true,
+   "canli_icin": [
+    "PMS / kanal yöneticisi bağlantısı (gerçek müsaitlik ve fiyat)",
+    "Ödeme altyapısı (3D Secure) ve iade süreçleri",
+    "E-posta onay servisi ve canlı destek kanalı",
+    "Gerçek otel fotoğrafları, 3D model ölçüleri ve izinleri",
+    "Turizm işletme belgesi, ruhsat ve KVKK aydınlatma metinleri",
+    "Housekeeping ikizi için PMS oda durumu ve personel çizelgesi entegrasyonu",
+    "Reklam platformu raporlama bağlantıları ve onaylı ölçüm (çerez) altyapısı",
+    "Alan adı, barındırma ve SSL sertifikası"
+   ],
+   "sayfa": 6,
+   "url": "https://emre5528.github.io/ajans-urunler/u/nova-pera-otel/",
+   "renk": "#d6b270",
+   "simge": "N"
   },
   {
    "slug": "valens-asistan",

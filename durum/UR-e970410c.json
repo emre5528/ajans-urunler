@@ -1,0 +1,168 @@
+{
+ "kod": "UR-e970410c",
+ "durum": "yayin_bekliyor",
+ "baslangic": "2026-11-30T08:00:07+00:00",
+ "guncelleme": "2026-11-30T08:24:25+00:00",
+ "tur": "DEMO · kurgusal ürün · statik prototip",
+ "yeniden_deneme": null,
+ "olcum": {
+  "cagri": 0,
+  "sure_s": 0.0,
+  "adim": 0,
+  "girdi": 0,
+  "cikti": 0,
+  "onbellek_okuma": 0,
+  "onbellek_yazma": 0,
+  "api_esdegeri_usd": 0.0,
+  "toplam_token": 0,
+  "not": "Abonelik (OAuth) kullanımı; API eşdeğeri faturalanmaz."
+ },
+ "olcum_asama": {
+  "plan": {
+   "sure_s": 10.4,
+   "toplam_token": 5376,
+   "cagri": 1,
+   "adim": 2
+  },
+  "arastirma": {
+   "sure_s": 3.0,
+   "toplam_token": 0,
+   "cagri": 0,
+   "adim": 0
+  },
+  "iskele": {
+   "sure_s": 3.7,
+   "toplam_token": 0,
+   "cagri": 0,
+   "adim": 0
+  },
+  "fotograf": {
+   "sure_s": 58.4,
+   "toplam_token": 30463,
+   "cagri": 1,
+   "adim": 8
+  },
+  "uretim": {
+   "sure_s": 905.8,
+   "toplam_token": 6014711,
+   "cagri": 1,
+   "adim": 72
+  },
+  "kalite": {
+   "sure_s": 65.8,
+   "toplam_token": 0,
+   "cagri": 0,
+   "adim": 0
+  },
+  "gorsel_inceleme": {
+   "sure_s": 30.0,
+   "toplam_token": 61851,
+   "cagri": 2,
+   "adim": 14
+  },
+  "teknik_inceleme": {
+   "sure_s": 88.6,
+   "toplam_token": 324774,
+   "cagri": 2,
+   "adim": 16
+  },
+  "senaryo:onarim": {
+   "sure_s": 55.8,
+   "toplam_token": 359474,
+   "cagri": 1,
+   "adim": 21
+  },
+  "testler": {
+   "sure_s": 147.6,
+   "toplam_token": 0,
+   "cagri": 0,
+   "adim": 0
+  },
+  "imza": {
+   "sure_s": 0.0,
+   "toplam_token": 0,
+   "cagri": 0,
+   "adim": 0
+  },
+  "yayin": {
+   "sure_s": 0.2,
+   "toplam_token": 0,
+   "cagri": 0,
+   "adim": 0
+  }
+ },
+ "model": "Gemini",
+ "asamalar": [
+  {
+   "ad": "plan",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:00:17+00:00"
+  },
+  {
+   "ad": "arastirma",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:00:20+00:00"
+  },
+  {
+   "ad": "iskele",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:00:24+00:00"
+  },
+  {
+   "ad": "fotograf",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:01:22+00:00"
+  },
+  {
+   "ad": "uretim",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:16:28+00:00"
+  },
+  {
+   "ad": "kalite",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:20:01+00:00"
+  },
+  {
+   "ad": "gorsel_inceleme",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:20:15+00:00"
+  },
+  {
+   "ad": "teknik_inceleme",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:20:56+00:00"
+  },
+  {
+   "ad": "senaryo",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:21:28+00:00"
+  },
+  {
+   "ad": "testler",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:23:56+00:00"
+  },
+  {
+   "ad": "imza",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:23:56+00:00"
+  },
+  {
+   "ad": "yayin",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:24:25+00:00"
+  },
+  {
+   "ad": "puan",
+   "durum": "tamamlandi",
+   "zaman": "2026-11-30T08:21:28+00:00"
+  }
+ ],
+ "url": "https://emre5528.github.io/ajans-urunler/u/nova-pera-otel/",
+ "urun": {
+  "slug": "nova-pera-otel",
+  "ad": "Nova Pera 3D Otel",
+  "sektor": "otel"
+ }
+}
